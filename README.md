@@ -48,7 +48,7 @@ I’m a tech enthusiast with a strong hold  interest in Java, Artificial Intelli
 
 <p align="center">
   <a href="https://git-wrapped.com/profiles/tanviruman?theme=4">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=tanviruman&theme=4" alt="My 2026 GitHub Wrapped" width="100%">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=tanviruman&theme=0" alt="My 2026 GitHub Wrapped" width="100%">
   </a>
 </p>
 
