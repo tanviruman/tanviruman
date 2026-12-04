@@ -14,6 +14,11 @@
   <img src="https://img.shields.io/badge/Resume-View-1e88e5?style=flat-square&logo=readthedocs">
 </a>
 </p>
+<p align="center">
+  <a href="https://git-wrapped.com/profiles/tanviruman?theme=4">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=tanviruman&theme=4" alt="My 2026 GitHub Wrapped" width="100%">
+  </a>
+</p>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Md.%20Tanvir%20Ahmed&fontSize=42&fontAlignY=32&desc=Undergraduate%20CSE%20Student%20@%20United%20International%20University&descSize=16&descAlignY=51&animation=twinkling" width="100%"/>
